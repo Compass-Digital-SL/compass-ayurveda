@@ -88,6 +88,7 @@ p { text-wrap: pretty; margin: 0; }
 .ringmap-art circle.c { fill: rgba(164,151,255,.18); stroke: var(--lily); }
 .ringmap-links { list-style: none; margin: 0; padding: 0; }
 .ringmap-links li { position: absolute; left: 50%; top: calc(50% - var(--r) / 600 * 100%); transform: translate(-50%, -50%); }
+.ringmap-links li:nth-child(even) { top: calc(50% + var(--r) / 600 * 100%); }
 .ringmap-links a {
   display: inline-block; padding: 7px 14px; border-radius: 999px; background: var(--ground-deep); border: 1px solid var(--hairline);
   text-decoration: none; font: 600 .86rem/1.2 var(--body); white-space: nowrap; color: var(--text-2);
