@@ -1,0 +1,9 @@
+{
+  "name": "compass-ayurveda",
+  "private": true,
+  "description": "Lilywick, a fictional ayurveda house: Compass Digital concept landing page",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
